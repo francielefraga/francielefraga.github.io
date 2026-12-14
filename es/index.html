@@ -17,12 +17,17 @@ pagina: inicio
     </div>
   </div>
   <div class="abertura-foto">
-    <div class="circulos" aria-hidden="true">
-      {% include icone.html forma="quadras" tom="pessego" tamanho=76 %}
-      {% include icone.html forma="predio" tom="salvia" tamanho=76 %}
-      {% include icone.html forma="planta" tom="rose" tamanho=76 %}
-      {% include icone.html forma="cupula" tom="noite" tamanho=76 %}
-    </div>
+    <nav class="circulos" aria-label="{{ t.atalhos | default: 'Atalhos' }}">
+      {%- assign formas = "quadras,predio,planta,cupula" | split: "," -%}
+      {%- assign tons = "pessego,salvia,rose,noite" | split: "," -%}
+      {%- for item in t.menu offset: 1 limit: 4 %}
+      {%- assign i = forloop.index0 %}{% assign f_icone = formas[i] %}{% assign t_icone = tons[i] %}
+      <a class="circulo-link" href="{{ item.endereco | relative_url }}">
+        {% include icone.html forma=f_icone tom=t_icone tamanho=76 %}
+        <span class="circulo-rotulo">{{ item.titulo }} {% include seta.html %}</span>
+      </a>
+      {%- endfor %}
+    </nav>
     {%- if c.foto != "" %}
     <img class="recorte{% if c.foto_preto_e_branco %} pb{% endif %}" src="{{ c.foto | relative_url }}" alt="{{ c.foto_descricao | escape }}">
     {%- endif %}

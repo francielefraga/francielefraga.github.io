@@ -8,11 +8,7 @@ titulo: Currículum
 {% include cabecalho.html forma="seixos" tom="rose" titulo=c.titulo %}
 
 <section class="perfil{% if c.foto == "" %} sem-foto{% endif %}">
-  {%- if c.foto != "" %}
-  <div class="perfil-foto revela">
-    {% include foto.html src=c.foto rotulo="rosto" alt=c.foto_descricao proporcao="4 / 5" %}
-  </div>
-  {%- endif %}
+
   <div class="perfil-texto revela">
     {%- for p in c.apresentacao %}
     <p{% if forloop.first %} class="destaque"{% endif %}>{{ p }}</p>
@@ -22,5 +18,10 @@ titulo: Currículum
     </ul>
     <a class="botao botao-primario" href="{{ c.lattes }}" target="_blank" rel="noopener"><i class="ai ai-lattes" aria-hidden="true"></i> {{ c.botao_lattes }} {% include seta.html %}</a>
   </div>
+  {%- if c.foto != "" %}
+  <div class="perfil-foto revela">
+    {% include foto.html src=c.foto rotulo="rosto" alt=c.foto_descricao proporcao="4 / 5" %}
+  </div>
+  {%- endif %}
 </section>
 

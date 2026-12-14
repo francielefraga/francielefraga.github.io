@@ -5,7 +5,7 @@ texto: "Si tiene preguntas o comentarios sobre el material de este sitio, escrí
 texto_email: Si lo prefiere, escriba directamente a
 
 # Imagem ao lado do formulário. Deixe "" para não usar.
-imagem: assets/fotos/obra-concreto.jpg
+imagem: assets/fotos/casa-dancante.jpg
 
 campo_nome: Nombre
 campo_nome_dica: Su nombre completo

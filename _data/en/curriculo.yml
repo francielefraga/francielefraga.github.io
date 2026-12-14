@@ -1,7 +1,7 @@
 # PÁGINA CURRÍCULO
 
 titulo: Curriculum vitae
-foto: ""                 # ex.: assets/fotos/fran-rosto.jpg (deixe vazio para não usar foto)
+foto: assets/fotos/fran-biblioteca.jpg
 foto_descricao: Portrait of Franciele Fraga
 
 # Texto de apresentação. Cada item da lista abaixo vira um parágrafo.

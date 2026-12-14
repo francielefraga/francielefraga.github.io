@@ -10,7 +10,7 @@ email: franciele.fraga@ufpel.edu.br
 # Chave do formulário de contato (serviço gratuito Web3Forms).
 # Veja o passo a passo no GUIA-DE-EDICAO.md, seção "Ativar o formulário".
 # Enquanto estiver vazia, o formulário mostra o e-mail no lugar do envio.
-web3forms_chave: ""
+web3forms_chave: "6844ae36-9c72-4ef5-9228-e86588e73131"
 
 # Idiomas. "ativos" aparecem como botões clicáveis (textos em _data/en e _data/es).
 # Os demais aparecem apagados, com a indicação "em breve".
