@@ -23,6 +23,6 @@ titulo: Contato
   </form>
 
   {%- if c.imagem != "" %}
-  <div class="contato-imagem revela"><img src="{{ c.imagem | relative_url }}" alt="" loading="lazy"></div>
+  <figure class="contato-imagem revela"><img src="{{ c.imagem | relative_url }}" alt="" loading="lazy">{% if c.imagem_legenda and c.imagem_legenda != "" %}<figcaption class="legenda">{{ c.imagem_legenda }}</figcaption>{% endif %}</figure>
   {%- endif %}
 </div>

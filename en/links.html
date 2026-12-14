@@ -7,6 +7,7 @@ titulo: Links
 {%- assign c = site.data[page.lang].links -%}
 {% include cabecalho.html forma="quadras" tom="salvia" titulo=c.titulo intro=c.introducao imagens=c.imagens %}
 
+<div class="links-area{% if c.imagem and c.imagem != "" %} com-foto{% endif %}">
 <div class="lista-links">
   {%- for l in c.itens %}
   <a class="link-inst revela" href="{{ l.link }}" target="_blank" rel="noopener">
@@ -18,4 +19,8 @@ titulo: Links
     {% include seta.html %}
   </a>
   {%- endfor %}
+</div>
+{%- if c.imagem and c.imagem != "" %}
+<figure class="links-foto revela"><img src="{{ c.imagem | relative_url }}" alt="" loading="lazy">{% if c.imagem_legenda and c.imagem_legenda != "" %}<figcaption class="legenda">{{ c.imagem_legenda }}</figcaption>{% endif %}</figure>
+{%- endif %}
 </div>

@@ -6,6 +6,10 @@ introducao: Institutions, programmes and research groups I work with.
 # Imagens ao lado do título (até 2). Apague as linhas para não usar imagem.
 imagens: []
 
+# Foto à direita da lista de links, com legenda. Deixe imagem: "" para não usar.
+imagem: assets/fotos/atomium.jpg
+imagem_legenda: "Atomium, Brussels, Belgium"
+
 itens:
   - sigla: PROGRAU
     nome: Graduate Programme in Architecture and Urbanism

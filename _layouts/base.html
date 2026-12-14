@@ -81,5 +81,9 @@
 </main>
 
 <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+{%- comment -%} Contador de visitas (GoatCounter). Só funciona no site publicado; os números ficam visíveis apenas no painel da conta. {%- endcomment -%}
+{%- if jekyll.environment == "production" and site.goatcounter != "" %}
+<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{%- endif %}
 </body>
 </html>

@@ -78,3 +78,9 @@ Copie o conteúdo do arquivo `.yml` para a IA (Claude, ChatGPT ou outra), peça 
 
 ## 6. Se algo der errado
 Se o site não atualizar depois de alguns minutos, provavelmente um `.yml` ficou com erro de formato. No GitHub, abra a aba **Actions**: o item com um X vermelho mostra o arquivo com problema. Para voltar à versão anterior de um arquivo, abra o arquivo, clique em **History** e copie o texto da versão que funcionava.
+
+## Contador de visitas (GoatCounter)
+
+O site conta as visitas pelo GoatCounter. Os números aparecem só para você, no painel https://francielefraga.goatcounter.com (entre com a sua conta). Os visitantes não veem nada.
+Para desligar o contador, abra `_config.yml` e troque a linha `goatcounter: "francielefraga"` por `goatcounter: ""`.
+Atenção: nas configurações (Settings) do GoatCounter, não ative nenhuma opção que deixe o painel ou a contagem públicos.

@@ -6,6 +6,7 @@ texto_email: Se preferir, escreva diretamente para
 
 # Imagem ao lado do formulário. Deixe "" para não usar.
 imagem: assets/fotos/casa-dancante.jpg
+imagem_legenda: "Casa Dançante, Praga, República Checa"
 
 campo_nome: Nome
 campo_nome_dica: Seu nome completo

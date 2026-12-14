@@ -27,7 +27,7 @@ img{display:block;max-width:100%}
 .menu ul a:hover{color:var(--fg-1)}
 .menu ul a:hover::after,.menu ul a[aria-current]::after{transform:scaleX(1)}
 .menu ul a[aria-current]{color:var(--fg-1);font-weight:600}
-.perfis{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:32px}
+.perfis{display:grid;grid-template-columns:repeat(3,40px);gap:10px;justify-content:start;margin-top:auto;padding-top:32px}
 .perfis a{width:40px;height:40px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:var(--brand-primary);background:var(--ff-vinho-100);font-size:20px;text-decoration:none;transition:background var(--dur-1) var(--ease-out),color var(--dur-1) var(--ease-out),transform var(--dur-2) var(--ease-out)}
 .perfis a:hover{background:var(--brand-primary);color:var(--ff-areia-50);transform:translateY(-2px)}
 .perfis .ui{width:18px;height:18px}
@@ -129,7 +129,6 @@ main>*{padding-inline:clamp(20px,5vw,72px)}
 .perfil p{font-size:17px}
 .perfil-foto img{max-height:640px}
 .perfil-texto p{margin:0 0 18px;color:var(--fg-2);text-align:justify}
-.perfil-texto p.destaque{font-size:18px;color:var(--fg-1)}
 .etiquetas{list-style:none;padding:0;margin:8px 0 28px;display:flex;flex-wrap:wrap;gap:8px}
 .etiquetas li{font:500 13px/1 var(--font-sans);padding:7px 12px;border-radius:999px;background:var(--ff-salvia-100);color:var(--ff-salvia-900)}
 .galeria{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -189,6 +188,15 @@ details li{margin-bottom:6px;break-inside:avoid}
 .link-inst:hover .seta{transform:translate(6px,0)}
 .link-inst:hover .sigla{color:var(--ff-framboesa-500)}
 
+.links-area.com-foto{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start;padding-bottom:24px}
+.links-area.com-foto .link-inst{grid-template-columns:minmax(0,160px) minmax(0,1fr) auto}
+.links-foto{margin:24px 0 0;position:sticky;top:32px}
+.links-foto img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:2px;max-height:620px;display:block}
+
+/* ---------- Legendas das fotos ---------- */
+figure.perfil-foto,figure.contato-imagem{margin:0}
+.legenda{margin-top:10px;font:400 12px/1.5 var(--font-mono);letter-spacing:.02em;color:var(--fg-3)}
+
 /* ---------- Contato ---------- */
 .contato{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);padding-top:48px;padding-bottom:72px}
 .formulario{display:grid;gap:18px}
@@ -243,6 +251,9 @@ details li{margin-bottom:6px;break-inside:avoid}
   .perfil,.contato,.serie,.cabeca.com-imagens{grid-template-columns:1fr}
   .cabeca-imagens{max-width:520px}
   .contato-imagem{display:none}
+  .links-area.com-foto{grid-template-columns:1fr}
+  .links-foto{position:static;max-width:360px}
+  .links-area.com-foto .link-inst{grid-template-columns:minmax(0,1fr) auto}
   .perfil-foto{position:static;max-width:360px}
   .link-inst{grid-template-columns:1fr auto}
   .link-inst .sigla{grid-column:1/-1}
