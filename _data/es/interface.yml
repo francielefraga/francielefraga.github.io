@@ -1,0 +1,38 @@
+# Textos fixos da interface (menu, botões, rodapé) em português.
+# Para traduzir: copie esta pasta "pt" para "en" ou "es" e troque só o texto depois dos dois-pontos.
+
+menu:
+  - titulo: Inicio
+    pagina: inicio
+    endereco: /es/
+  - titulo: Currículum
+    pagina: curriculo
+    endereco: /es/curriculo/
+  - titulo: Destacados
+    pagina: destaques
+    endereco: /es/destaques/
+  - titulo: Audiovisual
+    pagina: audiovisual
+    endereco: /es/audiovisual/
+  - titulo: Links
+    pagina: links
+    endereco: /es/links/
+  - titulo: Contacto
+    pagina: contato
+    endereco: /es/contato/
+
+assinatura: Investigación · Docencia · Patrimonio · Arquitectura · Ciudad
+abrir_menu: Abrir menú
+fechar_menu: Cerrar menú
+em_breve: próximamente
+ler: Leer
+ver_video: Ver
+ver_playlist: Ver lista
+ver_aulas: Ver las clases
+aulas: clases
+com: con
+rodape_titulo: ¿Conversamos?
+rodape_texto: Escríbame para proponer colaboraciones, invitarme a eventos o comentar algún trabajo.
+rodape_botao: Contactar
+direitos: Franciele Fraga
+pular: Saltar al contenido

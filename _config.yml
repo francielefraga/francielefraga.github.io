@@ -1,0 +1,28 @@
+# ============================================================
+#  CONFIGURAÇÕES GERAIS DO SITE
+#  Linhas que começam com # são comentários: o site ignora.
+# ============================================================
+
+title: Franciele Fraga
+description: Arquiteta e urbanista, pesquisadora em patrimônio cultural e morfologia urbana.
+email: franciele.fraga@ufpel.edu.br
+
+# Chave do formulário de contato (serviço gratuito Web3Forms).
+# Veja o passo a passo no GUIA-DE-EDICAO.md, seção "Ativar o formulário".
+# Enquanto estiver vazia, o formulário mostra o e-mail no lugar do envio.
+web3forms_chave: ""
+
+# Idiomas. "ativos" aparecem como botões clicáveis (textos em _data/en e _data/es).
+# Os demais aparecem apagados, com a indicação "em breve".
+idiomas:
+  ativos: [pt, en, es]
+  todos: [pt, en, es]
+
+# Endereço do site. Preencher depois de criar a conta no GitHub.
+# Ex.: url: "https://seu-usuario.github.io"
+url: ""
+baseurl: ""
+
+# ---- Não precisa mexer daqui para baixo ----
+permalink: pretty
+exclude: [GUIA-DE-EDICAO.md, README.md]

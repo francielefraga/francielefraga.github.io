@@ -1,0 +1,28 @@
+---
+layout: base
+lang: pt
+pagina: contato
+titulo: Contato
+---
+{%- assign c = site.data[page.lang].contato -%}
+{% capture email %}<p class="cabeca-email">{{ c.texto_email }} <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>{% endcapture %}
+{% include cabecalho.html forma="bolhas" tom="pessego" titulo=c.titulo intro=c.texto extra=email %}
+
+<div class="contato">
+  <form class="formulario revela" id="formulario" action="https://api.web3forms.com/submit" method="POST"
+        data-chave="{{ site.web3forms_chave }}" data-enviando="{{ c.enviando }}" data-sucesso="{{ c.sucesso }}" data-erro="{{ c.erro }}" data-nao-configurado="{{ c.nao_configurado }}">
+    <input type="hidden" name="access_key" value="{{ site.web3forms_chave }}">
+    <input type="hidden" name="from_name" value="Site Franciele Fraga">
+    <input type="checkbox" name="botcheck" class="armadilha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label>{{ c.campo_nome }}<input type="text" name="name" placeholder="{{ c.campo_nome_dica }}" required autocomplete="name"></label>
+    <label>{{ c.campo_email }}<input type="email" name="email" placeholder="{{ c.campo_email_dica }}" required autocomplete="email"></label>
+    <label>{{ c.campo_assunto }}<input type="text" name="subject" placeholder="{{ c.campo_assunto_dica }}" required></label>
+    <label>{{ c.campo_mensagem }}<textarea name="message" rows="7" placeholder="{{ c.campo_mensagem_dica }}" required></textarea></label>
+    <button class="botao botao-primario" type="submit"><svg class="ui" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg> {{ c.botao }}</button>
+    <p class="aviso" id="aviso" role="status" aria-live="polite"></p>
+  </form>
+
+  {%- if c.imagem != "" %}
+  <div class="contato-imagem revela"><img src="{{ c.imagem | relative_url }}" alt="" loading="lazy"></div>
+  {%- endif %}
+</div>

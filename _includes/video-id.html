@@ -1,0 +1,4 @@
+{%- assign vid = "" -%}
+{%- if include.link contains "youtube.com/watch" -%}{%- assign vid = include.link | split: "v=" | last | split: "&" | first -%}
+{%- elsif include.link contains "youtu.be/" -%}{%- assign vid = include.link | split: "youtu.be/" | last | split: "?" | first -%}
+{%- endif -%}

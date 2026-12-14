@@ -1,0 +1,23 @@
+# PÁGINA CONTATO
+
+titulo: Contact
+texto: "If you have questions or comments about material on this website, please contact me using the form below. I am always happy to receive feedback or consider participating in projects regarding any aspect of my work."
+texto_email: If you prefer, write directly to
+
+# Imagem ao lado do formulário. Deixe "" para não usar.
+imagem: assets/fotos/obra-concreto.jpg
+
+campo_nome: Name
+campo_nome_dica: Your full name
+campo_email: Email
+campo_email_dica: your.email@example.com
+campo_assunto: Subject
+campo_assunto_dica: Subject of your message
+campo_mensagem: Message
+campo_mensagem_dica: Write your message
+botao: Send message
+enviando: Sending...
+sucesso: Message sent. Thank you for getting in touch, I will reply soon.
+erro: The message could not be sent. Please write directly to the email address above.
+nao_configurado: The form is being set up. For now, please write directly to the email address above.
+

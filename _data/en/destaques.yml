@@ -1,0 +1,68 @@
+# PÁGINA DESTAQUES
+# Poucas produções escolhidas. Para incluir uma nova, copie um bloco
+# inteiro (do "- tipo" até a última linha dele) e troque os textos.
+# Campos:
+#   tipo: Article | Capítulo de livro | Dissertação | Tese | Livro ...
+#   imagem: opcional, ex.: assets/fotos/capa-artigo.jpg
+#   link: endereço para ler o trabalho (deixe "" se não houver)
+
+titulo: Highlights
+introducao: A selection of published work. The full list is in my Lattes CV.
+
+# Imagens ao lado do título (até 2). Apague as linhas para não usar imagem.
+imagens: []
+
+itens:
+  - tipo: Book chapter
+    ano: 2026
+    titulo: "Verbete Villas"
+    autores: PEREIRA, F. F.; ALFONSO, L. P.; SILVEIRA, A. M.
+    publicacao: "In: Dicionário de História de Pelotas, volume II. Pelotas: UFPel, 2026, p. 381-383."
+    temas: [Villas, Pelotas]
+    imagem: ""
+    link: https://www.editoracabana.com/cat%C3%A1logo/dicionario-pelotas
+
+  - tipo: Article
+    ano: 2025
+    titulo: "O patrimônio industrial na paisagem urbana: conformação e apropriação de espaços públicos no eixo porto-ferrovia em Pelotas/RS"
+    autores: PEREIRA, F. F.; GOMES, C. H. C.; HECK, R. M.
+    publicacao: "PIXO – Revista de Arquitetura, Cidade e Contemporaneidade, v. 9, p. 227-243, 2025."
+    temas: [Industrial heritage, Port, Railway]
+    imagem: ""
+    link: https://periodicos.ufpel.edu.br/index.php/pixo/article/view/28655
+
+  - tipo: Article
+    ano: 2024
+    titulo: "Stories of the grandmothers' houses"
+    autores: PEREIRA, F. F.; ALFONSO, L. P.; SILVEIRA, A. M.
+    publicacao: "Paranoá (UnB), v. 17, e53593, 2024."
+    temas: [Intangible heritage, Villas and catalogue houses]
+    imagem: ""
+    link: https://periodicos.unb.br/index.php/paranoa/article/view/53593
+
+  - tipo: Article
+    ano: 2023
+    titulo: "Entre a história e a memória: o curso técnico em edificações e o patrimônio cultural de Jaguarão/RS"
+    autores: PEREIRA, F. F.; LEON, A. D.
+    publicacao: "Cadernos de Educação (UFPel), v. 1, p. 1-27, 2023."
+    temas: [Heritage education, Jaguarão]
+    imagem: ""
+    link: https://doi.org/10.15210/educacao.vi67.6705
+
+  - tipo: Master's dissertation
+    ano: 2021
+    titulo: "A arquitetura feminina: o cotidiano e os ambientes residenciais nas Villas e Casas de Catálogo em Pelotas-RS"
+    autores: PEREIRA, F. F.
+    publicacao: "PROGRAU/UFPel, 2021. Supervisor: Louise Prado Alfonso. Co-supervisor: Aline Montagna da Silveira."
+    temas: [Women, Villas, Catalogue houses]
+    imagem: ""
+    link: http://guaiaca.ufpel.edu.br:8080/handle/prefix/9266
+
+  - tipo: Article
+    ano: 2021
+    titulo: "Villas e Casas de Catálogo no sítio do Primeiro Loteamento de Pelotas-RS: relações entre tipologia arquitetônica e morfologia urbana"
+    autores: SILVA, V. F. B.; SILVEIRA, A. M.; PEREIRA, F. F.
+    publicacao: "Revista de Morfologia Urbana, v. 9, p. 1-16, 2021."
+    temas: [Urban morphology, Building typology]
+    imagem: ""
+    link: http://revistademorfologiaurbana.org/index.php/rmu/article/view/181

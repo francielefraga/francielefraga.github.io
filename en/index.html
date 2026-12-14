@@ -1,0 +1,30 @@
+---
+layout: base
+lang: en
+pagina: inicio
+---
+{%- assign c = site.data[page.lang].inicio -%}
+{%- assign t = site.data[page.lang].interface -%}
+<section class="abertura">
+  <div class="abertura-texto">
+    {% include monograma.html tamanho=168 nome=true tom="noite" classe="revela" %}
+    <h1 class="revela">Franciele <span>Fraga</span></h1>
+    <p class="abertura-sub revela">{{ c.subtitulo }}</p>
+    <p class="rotulo revela">{{ t.assinatura }}</p>
+    <div class="acoes revela">
+      <a class="botao botao-acento" href="{{ c.botao_1_link | relative_url }}">{{ c.botao_1 }} {% include seta.html %}</a>
+      <a class="botao botao-contorno-claro" href="{{ c.botao_2_link | relative_url }}">{{ c.botao_2 }}</a>
+    </div>
+  </div>
+  <div class="abertura-foto">
+    <div class="circulos" aria-hidden="true">
+      {% include icone.html forma="quadras" tom="pessego" tamanho=76 %}
+      {% include icone.html forma="predio" tom="salvia" tamanho=76 %}
+      {% include icone.html forma="planta" tom="rose" tamanho=76 %}
+      {% include icone.html forma="cupula" tom="noite" tamanho=76 %}
+    </div>
+    {%- if c.foto != "" %}
+    <img class="recorte{% if c.foto_preto_e_branco %} pb{% endif %}" src="{{ c.foto | relative_url }}" alt="{{ c.foto_descricao | escape }}">
+    {%- endif %}
+  </div>
+</section>

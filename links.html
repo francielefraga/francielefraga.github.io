@@ -1,0 +1,21 @@
+---
+layout: base
+lang: pt
+pagina: links
+titulo: Links
+---
+{%- assign c = site.data[page.lang].links -%}
+{% include cabecalho.html forma="quadras" tom="salvia" titulo=c.titulo intro=c.introducao imagens=c.imagens %}
+
+<div class="lista-links">
+  {%- for l in c.itens %}
+  <a class="link-inst revela" href="{{ l.link }}" target="_blank" rel="noopener">
+    <span class="sigla">{{ l.sigla }}</span>
+    <span class="link-corpo">
+      <strong>{{ l.nome }}</strong>
+      <span>{{ l.instituicao }}{% if l.vinculo != "" %} · {{ l.vinculo }}{% endif %}</span>
+    </span>
+    {% include seta.html %}
+  </a>
+  {%- endfor %}
+</div>

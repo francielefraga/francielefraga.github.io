@@ -1,0 +1,17 @@
+{%- comment -%} Monograma FF do design system. Parâmetros: tamanho, tom (vinho|noite|nuvem), nome (true/false) {%- endcomment -%}
+{%- assign tom = include.tom | default: "vinho" -%}
+{%- case tom -%}
+{%- when "noite" -%}{%- assign f = "var(--ff-noite)" -%}{%- assign l = "var(--ff-pessego-300)" -%}{%- assign s = "var(--ff-rose-300)" -%}
+{%- when "nuvem" -%}{%- assign f = "var(--ff-nuvem)" -%}{%- assign l = "var(--ff-vinho-700)" -%}{%- assign s = "var(--ff-vinho-700)" -%}
+{%- else -%}{%- assign f = "var(--ff-vinho-700)" -%}{%- assign l = "var(--ff-pessego-300)" -%}{%- assign s = "var(--ff-rose-300)" -%}
+{%- endcase -%}
+<svg class="monograma {{ include.classe }}" viewBox="0 0 200 200" width="{{ include.tamanho | default: 120 }}" height="{{ include.tamanho | default: 120 }}" role="img" aria-label="FF, Franciele Fraga">
+  <rect width="200" height="200" rx="6" fill="{{ f }}"/>
+  {%- if include.nome -%}
+  <text x="100" y="118" text-anchor="middle" font-family="'Young Serif', Georgia, serif" font-size="96" letter-spacing="-10" fill="{{ l }}">FF</text>
+  <line x1="24" y1="142" x2="176" y2="142" stroke="{{ s }}" stroke-width="1.2"/>
+  <text x="100" y="166" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="11.5" font-weight="500" letter-spacing="2.4" fill="{{ s }}">FRANCIELE FRAGA</text>
+  {%- else -%}
+  <text x="100" y="138" text-anchor="middle" font-family="'Young Serif', Georgia, serif" font-size="104" letter-spacing="-11" fill="{{ l }}">FF</text>
+  {%- endif -%}
+</svg>

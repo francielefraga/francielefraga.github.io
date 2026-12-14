@@ -1,0 +1,23 @@
+# PÁGINA CONTATO
+
+titulo: Contato
+texto: Se você tiver dúvidas ou comentários sobre o material deste site, entre em contato pelo formulário abaixo. Recebo com satisfação retornos sobre o meu trabalho e estou aberta a considerar a participação em projetos relacionados a qualquer uma das minhas áreas de atuação.
+texto_email: Se preferir, escreva diretamente para
+
+# Imagem ao lado do formulário. Deixe "" para não usar.
+imagem: assets/fotos/obra-concreto.jpg
+
+campo_nome: Nome
+campo_nome_dica: Seu nome completo
+campo_email: E-mail
+campo_email_dica: seu.email@exemplo.com
+campo_assunto: Assunto
+campo_assunto_dica: Assunto da mensagem
+campo_mensagem: Mensagem
+campo_mensagem_dica: Escreva sua mensagem
+botao: Enviar mensagem
+enviando: Enviando...
+sucesso: Mensagem enviada. Obrigada pelo contato, responderei em breve.
+erro: Não foi possível enviar agora. Escreva diretamente para o e-mail acima.
+nao_configurado: O formulário está em configuração. Por enquanto, escreva diretamente para o e-mail acima.
+

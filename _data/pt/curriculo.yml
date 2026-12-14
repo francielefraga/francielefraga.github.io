@@ -1,0 +1,23 @@
+# PÁGINA CURRÍCULO
+
+titulo: Currículo
+foto: ""                 # ex.: assets/fotos/fran-rosto.jpg (deixe vazio para não usar foto)
+foto_descricao: Retrato de Franciele Fraga
+
+# Texto de apresentação. Cada item da lista abaixo vira um parágrafo.
+# Fonte: resumo do Currículo Lattes (atualizado em 04/12/2026).
+apresentacao:
+  - "Arquiteta e urbanista formada pela Universidade Federal de Pelotas (2019), mestre em Arquitetura e Urbanismo pelo Programa de Pós-Graduação em Arquitetura e Urbanismo (PROGRAU/UFPel), na linha de pesquisa Teoria, História, Patrimônio e Crítica (2021). Licenciada com habilitação em Arquitetura e Urbanismo pelo Curso de Formação Pedagógica para Graduados não Licenciados do IFSul, Campus Pelotas (2023), e especialista em Conservação e Restauração do Patrimônio Cultural Edificado pela Fundação Joaquim Nabuco (2024)."
+  - "Foi professora substituta do Curso Técnico em Edificações do IFSul, Campus Avançado Jaguarão (2020-2022), e do Curso de Arquitetura e Urbanismo da UFPel (2023-2024)."
+  - "Doutoranda em Arquitetura e Urbanismo no PROGRAU/UFPel (2024-atual), bolsista do CNPq, com período sanduíche na Faculdade de Engenharia da Universidade do Porto pelo Programa de Doutorado Sanduíche no Exterior (PDSE/CAPES, 2026). Pesquisadora colaboradora do Núcleo de Estudos de Arquitetura Brasileira (NEAB) da FAUrb/UFPel."
+
+# Palavras que aparecem como etiquetas abaixo do texto.
+temas:
+  - Patrimônio cultural
+  - Morfologia urbana
+  - História da arquitetura
+  - Educação patrimonial
+
+botao_lattes: Currículo Lattes completo
+lattes: http://lattes.cnpq.br/6071776381676775
+

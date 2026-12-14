@@ -1,0 +1,15 @@
+# PÁGINA INICIAL
+# Foto: coloque o arquivo em assets/fotos/ e escreva o nome abaixo.
+# Para o efeito de recorte (contorno branco em volta da pessoa),
+# use uma foto PNG com fundo transparente. Veja o GUIA-DE-EDICAO.md.
+
+foto: ""                 # ex.: assets/fotos/fran-recorte.png (deixe vazio para não usar foto)
+foto_descricao: Foto de Franciele Fraga
+foto_preto_e_branco: false   # true = foto em preto e branco
+
+subtitulo: Arquiteta e urbanista, pesquisadora e professora
+
+botao_1: Ver destaques
+botao_1_link: /destaques/
+botao_2: Entrar em contato
+botao_2_link: /contato/

@@ -1,0 +1,85 @@
+{%- assign lang = page.lang | default: "pt" -%}
+{%- assign t = site.data[lang].interface -%}
+{%- if lang == "pt" %}{% assign prefixo = "" %}{% else %}{% assign prefixo = "/" | append: lang %}{% endif -%}
+<!DOCTYPE html>
+<html lang="{% if lang == 'pt' %}pt-BR{% else %}{{ lang }}{% endif %}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.titulo %}{{ page.titulo }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Hanken+Grotesk:ital,wght@0,300..700;1,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css">
+<link rel="stylesheet" href="{{ '/assets/css/marca.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="pg-{{ page.pagina }}">
+<a class="pular" href="#conteudo">{{ t.pular | default: "Pular para o conteúdo" }}</a>
+
+<aside class="lateral" id="lateral">
+  <div class="lateral-topo">
+    <a class="marca" href="{{ prefixo | append: '/' | relative_url }}" aria-label="{{ site.title }}, início">
+      {% include monograma.html tamanho=44 %}
+      <span class="marca-nome">Franciele<br><em>Fraga</em></span>
+    </a>
+    <button class="botao-menu" id="botao-menu" aria-expanded="false" aria-controls="menu" aria-label="{{ t.abrir_menu }}">
+      <svg class="ui" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="7" y2="7"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="17" y2="17"/></svg>
+    </button>
+  </div>
+
+  <nav class="menu" id="menu" aria-label="Menu principal">
+    <ul>
+      {%- for item in t.menu %}
+      <li><a href="{{ item.endereco | relative_url }}"{% if page.pagina == item.pagina %} aria-current="page"{% endif %}>{{ item.titulo }}</a></li>
+      {%- endfor %}
+    </ul>
+
+    <div class="perfis" aria-label="Perfis acadêmicos">
+      {%- for p in site.data.perfis %}
+      <a href="{{ p.link }}" target="_blank" rel="noopener" title="{{ p.nome }}" aria-label="{{ p.nome }}">{% include perfil-icone.html icone=p.icone %}</a>
+      {%- endfor %}
+    </div>
+
+    <div class="idiomas" aria-label="Idioma">
+      {%- for i in site.idiomas.todos %}
+        {%- if site.idiomas.ativos contains i %}
+        {%- if i == "pt" %}{% assign alvo = "" %}{% else %}{% assign alvo = "/" | append: i %}{% endif %}
+        {%- if page.pagina == "inicio" %}{% assign alvo = alvo | append: "/" %}{% else %}{% assign alvo = alvo | append: "/" | append: page.pagina | append: "/" %}{% endif %}
+        <a href="{{ alvo | relative_url }}" lang="{{ i }}"{% if i == lang %} aria-current="true"{% endif %}>{{ i | upcase }}</a>
+        {%- else %}
+        <span class="inativo" title="{{ t.em_breve }}">{{ i | upcase }}</span>
+        {%- endif %}
+      {%- endfor %}
+    </div>
+  </nav>
+</aside>
+
+<main id="conteudo">
+{{ content }}
+
+{%- unless page.pagina == "contato" %}
+<section class="convite revela">
+  <div>
+    <h2>{{ t.rodape_titulo }}</h2>
+    <p>{{ t.rodape_texto }}</p>
+  </div>
+  <div class="convite-acoes">
+    <a class="botao botao-claro" href="{{ prefixo | append: '/contato/' | relative_url }}">{{ t.rodape_botao }} {% include seta.html %}</a>
+    <span class="convite-email">{{ site.email }}</span>
+  </div>
+</section>
+{%- endunless %}
+
+<footer class="rodape">
+  <span>© {{ site.time | date: "%Y" }} {{ t.direitos }}</span>
+  <span>{{ t.assinatura }}</span>
+</footer>
+</main>
+
+<script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+Coloque aqui as fotos do site. Nomes sugeridos:
+- fran-recorte.png   (página inicial, PNG com fundo transparente)
+- fran-rosto.jpg     (página Currículo)
+- aula.jpg, grupo-pesquisa.jpg, evento.jpg, obra.jpg   (galeria do Currículo)
+Depois, escreva o caminho no arquivo .yml da página. Veja GUIA-DE-EDICAO.md.

@@ -1,0 +1,28 @@
+# PÁGINA LINKS: instituições e grupos aos quais você está vinculada.
+
+titulo: Links
+introducao: Instituições, programas e grupos de pesquisa com os quais desenvolvo meu trabalho.
+
+# Imagens ao lado do título (até 2). Apague as linhas para não usar imagem.
+imagens:
+  - assets/fotos/evento.jpg
+  - assets/fotos/obra-aqueduto.jpg
+
+itens:
+  - sigla: PROGRAU
+    nome: Programa de Pós-Graduação em Arquitetura e Urbanismo
+    instituicao: FAUrb/UFPel
+    vinculo: Doutoranda (2024-atual)
+    link: https://wp.ufpel.edu.br/prograufaurb/
+
+  - sigla: NEAB
+    nome: Núcleo de Estudos de Arquitetura Brasileira
+    instituicao: FAUrb/UFPel
+    vinculo: Pesquisadora colaboradora
+    link: https://wp.ufpel.edu.br/neab/neab/
+
+  - sigla: Cidades Médias
+    nome: Grupo de Pesquisa Cidades Médias
+    instituicao: PROGRAU/UFPel
+    vinculo: Pesquisadora integrante
+    link: https://wp.ufpel.edu.br/pesquisacidadesmedias/

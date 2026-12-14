@@ -1,0 +1,8 @@
+{%- comment -%} Foto ou espaço reservado. Parâmetros: src, rotulo, alt, proporcao, classe {%- endcomment -%}
+{%- if include.src and include.src != "" -%}
+<img class="foto {{ include.classe }}" src="{{ include.src | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy" style="aspect-ratio:{{ include.proporcao | default: '4 / 5' }}">
+{%- else -%}
+<div class="foto vaga {{ include.classe }}" style="aspect-ratio:{{ include.proporcao | default: '4 / 5' }}" role="img" aria-label="Espaço reservado para foto: {{ include.rotulo }}">
+  <span class="rotulo">Foto · {{ include.rotulo }}</span>
+</div>
+{%- endif -%}

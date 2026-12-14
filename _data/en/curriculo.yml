@@ -1,0 +1,23 @@
+# PÁGINA CURRÍCULO
+
+titulo: Curriculum vitae
+foto: ""                 # ex.: assets/fotos/fran-rosto.jpg (deixe vazio para não usar foto)
+foto_descricao: Portrait of Franciele Fraga
+
+# Texto de apresentação. Cada item da lista abaixo vira um parágrafo.
+# Fonte: resumo do Currículo Lattes (atualizado em 04/12/2026).
+apresentacao:
+  - "Architect and urban planner, graduated from the Federal University of Pelotas (UFPel, 2019), with a Master's in Architecture and Urbanism from the Graduate Programme in Architecture and Urbanism (PROGRAU/UFPel), in the Theory, History, Heritage and Criticism research line (2021). Licensed teacher in Architecture and Urbanism through the Teacher Training Course for Non-Licensed Graduates at IFSul, Pelotas campus (2023), and specialist in Conservation and Restoration of Built Cultural Heritage from the Joaquim Nabuco Foundation (2024)."
+  - "She was a substitute lecturer on the Technical Course in Building at IFSul, Jaguarão campus (2020-2022), and on the Architecture and Urbanism degree at UFPel (2023-2024)."
+  - "PhD candidate in Architecture and Urbanism at PROGRAU/UFPel (2024-present), with a CNPq scholarship and a visiting research period at the Faculty of Engineering of the University of Porto through the CAPES Sandwich Doctorate Abroad Programme (PDSE, 2026). Collaborating researcher at the Centre for Brazilian Architecture Studies (NEAB), FAUrb/UFPel."
+
+# Palavras que aparecem como etiquetas abaixo do texto.
+temas:
+  - Cultural heritage
+  - Urban morphology
+  - Architectural history
+  - Heritage education
+
+botao_lattes: Full Lattes CV (Brazil)
+lattes: http://lattes.cnpq.br/6071776381676775
+

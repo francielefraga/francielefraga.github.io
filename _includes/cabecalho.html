@@ -1,0 +1,13 @@
+{%- comment -%} Cabeçalho das páginas: ícone, título, introdução e até 2 imagens à direita {%- endcomment -%}
+<header class="cabeca{% if include.imagens and include.imagens.size > 0 %} com-imagens{% endif %}">
+  <div class="cabeca-texto revela">
+    <div class="cabeca-titulo">{% include icone.html forma=include.forma tom=include.tom %}<h1>{{ include.titulo }}</h1></div>
+    {%- if include.intro %}<p>{{ include.intro }}</p>{% endif %}
+    {{ include.extra }}
+  </div>
+  {%- if include.imagens and include.imagens.size > 0 %}
+  <div class="cabeca-imagens n{{ include.imagens.size }} revela">
+    {%- for im in include.imagens %}<img src="{{ im | relative_url }}" alt="" loading="lazy">{% endfor %}
+  </div>
+  {%- endif %}
+</header>

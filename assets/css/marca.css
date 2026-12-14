@@ -1,0 +1,45 @@
+/* ============================================================
+   MARCA: cores e fontes do design system "Franciele Fraga".
+   Para mudar uma cor do site inteiro, troque o código aqui.
+   Ex.: --ff-vinho-700: #6a2c4b;  →  --ff-vinho-700: #7a2f55;
+   ============================================================ */
+:root {
+  /* Vinho (cor principal) */
+  --ff-vinho-100: #f2e4ea; --ff-vinho-300: #c995ad; --ff-vinho-500: #8e4467; --ff-vinho-700: #6a2c4b; --ff-vinho-900: #43182f;
+  /* Sálvia (secundária) */
+  --ff-salvia-100: #eceedf; --ff-salvia-300: #bac196; --ff-salvia-500: #7d8754; --ff-salvia-700: #5c653b; --ff-salvia-900: #363c22;
+  /* Pêssego (acento) */
+  --ff-pessego-100: #fbeadb; --ff-pessego-300: #f2c29a; --ff-pessego-500: #e0975c; --ff-pessego-700: #9a5a27; --ff-pessego-900: #6b3d1a;
+  /* Rosé (apoio suave) */
+  --ff-rose-100: #f8ece8; --ff-rose-300: #e8c4bc; --ff-rose-500: #d79e92; --ff-rose-700: #a86a5e;
+  /* Framboesa e mel (pequenas doses) */
+  --ff-framboesa-500: #a63d68; --ff-mel-500: #d9b15a;
+  /* Neutros: areia (claros) e grafite (escuros) */
+  --ff-areia-50: #fffaf5; --ff-areia-100: #fbf4ee; --ff-areia-200: #f3e7dc; --ff-areia-300: #e6d5c6; --ff-areia-400: #cdb7a6;
+  --ff-grafite-300: #b3a3ab; --ff-grafite-500: #7e6c76; --ff-grafite-700: #503f49; --ff-grafite-900: #2b1a24;
+  --ff-nuvem: #fbf4ee; --ff-noite: #2b1a24;
+
+  /* Fontes (Google Fonts, gratuitas) */
+  --font-display: 'Young Serif', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+
+  /* Papéis das cores no site */
+  --bg-page: var(--ff-areia-100);
+  --surface-card: var(--ff-areia-50);
+  --surface-sunken: var(--ff-areia-200);
+  --fg-1: var(--ff-grafite-900);
+  --fg-2: var(--ff-grafite-700);
+  --fg-3: var(--ff-grafite-500);
+  --border-1: var(--ff-areia-300);
+  --border-2: var(--ff-areia-400);
+  --brand-primary: var(--ff-vinho-700);
+  --brand-accent: var(--ff-pessego-500);
+  --brand-accent-text: var(--ff-pessego-700);
+  --link-hover: var(--ff-framboesa-500);
+  --focus-ring: var(--ff-pessego-500);
+
+  /* Movimento */
+  --ease-out: cubic-bezier(.2,.7,.2,1);
+  --dur-1: 120ms; --dur-2: 200ms; --dur-3: 360ms;
+}

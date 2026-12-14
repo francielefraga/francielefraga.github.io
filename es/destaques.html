@@ -1,0 +1,23 @@
+---
+layout: base
+lang: es
+pagina: destaques
+titulo: Destacados
+---
+{%- assign c = site.data[page.lang].destaques -%}
+{%- assign t = site.data[page.lang].interface -%}
+{% include cabecalho.html forma="pilulas" tom="vinho" titulo=c.titulo intro=c.introducao imagens=c.imagens %}
+
+<div class="grade-cartoes">
+  {%- for d in c.itens %}
+  {%- if d.link != "" %}<a class="cartao revela" href="{{ d.link }}" target="_blank" rel="noopener">{% else %}<div class="cartao revela">{% endif %}
+    {%- if d.imagem != "" %}<img class="cartao-img" src="{{ d.imagem | relative_url }}" alt="" loading="lazy">{% endif %}
+    <div class="cartao-meta"><span class="rotulo">{{ d.tipo }}</span><span class="rotulo">{{ d.ano }}</span></div>
+    <h2>{{ d.titulo }}</h2>
+    <p class="autores">{{ d.autores }}</p>
+    <p class="fonte">{{ d.publicacao }}</p>
+    <ul class="etiquetas">{% for tema in d.temas %}<li>{{ tema }}</li>{% endfor %}</ul>
+    {%- if d.link != "" %}<span class="cartao-acao">{{ t.ler }} {% include seta.html %}</span>{% endif %}
+  {% if d.link != "" %}</a>{% else %}</div>{% endif %}
+  {%- endfor %}
+</div>
