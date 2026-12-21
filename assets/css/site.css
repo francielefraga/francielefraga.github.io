@@ -218,7 +218,8 @@ figure.perfil-foto,figure.contato-imagem{margin:0}
 /* ---------- Convite ao contato e rodapé ---------- */
 .convite{margin-top:96px;background:var(--ff-noite);color:var(--ff-areia-50);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px;padding-block:56px}
 .convite h2{font-size:clamp(30px,3.4vw,44px);color:var(--ff-areia-50)}
-.convite p{margin:10px 0 0;color:var(--ff-areia-300);max-width:48ch}
+.convite>div:first-child{flex:1 1 320px;min-width:0}
+.convite p{margin:10px 0 0;color:var(--ff-areia-300)}
 .convite-acoes{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
 .convite-email{font:500 13px/1 var(--font-mono);letter-spacing:.06em;color:var(--ff-pessego-300)}
 .rodape{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-block:22px;font:500 11px/1.4 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fg-3);border-top:1px solid var(--border-1)}
