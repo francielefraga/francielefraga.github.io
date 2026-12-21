@@ -76,6 +76,9 @@
 
 <footer class="rodape">
   <span>© {{ site.time | date: "%Y" }} {{ t.direitos }}</span>
+  {%- if site.contador_visivel and site.goatcounter != "" %}
+  <span class="contador" id="contador"{% if jekyll.environment == "production" %} hidden data-goatcounter-site="{{ site.goatcounter }}" data-idioma="{% if lang == 'pt' %}pt-BR{% else %}{{ lang }}{% endif %}"{% endif %}><span class="contador-ponto" aria-hidden="true"></span><strong class="contador-num">{% unless jekyll.environment == "production" %}1.248{% endunless %}</strong> {{ t.contador }}</span>
+  {%- endif %}
   <span>{{ t.assinatura }}</span>
 </footer>
 </main>

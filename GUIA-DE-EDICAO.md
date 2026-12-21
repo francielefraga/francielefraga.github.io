@@ -81,6 +81,11 @@ Se o site não atualizar depois de alguns minutos, provavelmente um `.yml` ficou
 
 ## Contador de visitas (GoatCounter)
 
-O site conta as visitas pelo GoatCounter. Os números aparecem só para você, no painel https://francielefraga.goatcounter.com (entre com a sua conta). Os visitantes não veem nada.
-Para desligar o contador, abra `_config.yml` e troque a linha `goatcounter: "francielefraga"` por `goatcounter: ""`.
-Atenção: nas configurações (Settings) do GoatCounter, não ative nenhuma opção que deixe o painel ou a contagem públicos.
+O site conta as visitas pelo GoatCounter. O painel completo fica em https://francielefraga.goatcounter.com (entre com a sua conta) e só você vê.
+O total de visitas do site inteiro também aparece no rodapé de todas as páginas, por exemplo "● 1.248 visitas desde dez. 2026".
+
+- Para o número aparecer, a opção "Allow adding visitor counts on your website" precisa estar ligada nas configurações (Settings) do GoatCounter. Se ela for desligada, o contador some do rodapé sozinho, sem quebrar nada.
+- Para tirar só o número do rodapé e continuar contando: em `_config.yml`, troque `contador_visivel: true` por `contador_visivel: false`.
+- Para desligar o GoatCounter por completo: em `_config.yml`, troque `goatcounter: "francielefraga"` por `goatcounter: ""`.
+- O texto ao lado do número fica em `_data/pt/interface.yml` (e en/es), na linha `contador:`.
+- O GoatCounter atualiza o total de tempos em tempos (pode levar algumas horas), então o número do rodapé não muda a cada visita.

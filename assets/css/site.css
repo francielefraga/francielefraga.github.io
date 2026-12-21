@@ -224,6 +224,12 @@ figure.perfil-foto,figure.contato-imagem{margin:0}
 .rodape{margin-top:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-block:22px;font:500 11px/1.4 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fg-3);border-top:1px solid var(--border-1)}
 .convite+.rodape{background:var(--ff-noite);color:var(--ff-grafite-300);border-top:1px solid rgba(251,244,238,.15)}
 .pg-inicio .convite{margin-top:0}
+/* Contador de visitas no rodapé */
+.contador{display:inline-flex;align-items:center;gap:8px}
+.contador[hidden]{display:none}
+.contador-ponto{width:6px;height:6px;border-radius:50%;background:var(--brand-accent)}
+.contador-num{font-weight:500;color:var(--ff-pessego-300)}
+.rodape:not(.convite+.rodape) .contador-num{color:var(--brand-accent-text)}
 
 /* ---------- Animação de entrada (elementos surgem ao rolar) ---------- */
 .js .revela{opacity:0;transform:translateY(18px);transition:opacity 600ms var(--ease-out),transform 600ms var(--ease-out)}

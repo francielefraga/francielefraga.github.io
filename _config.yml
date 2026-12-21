@@ -29,3 +29,5 @@ exclude: [GUIA-DE-EDICAO.md, README.md]
 
 # Contador de visitas (GoatCounter). Nome da conta; deixe "" para desligar.
 goatcounter: "francielefraga"
+# Mostrar o total de visitas no rodapé (true = sim, false = não)
+contador_visivel: true

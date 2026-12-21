@@ -52,3 +52,21 @@
     });
   }
 }
+
+// Contador de visitas no rodapé (total do site, vindo do GoatCounter).
+// Se a contagem pública estiver desligada no GoatCounter, o contador continua escondido.
+{
+  const contador = document.getElementById('contador');
+  const conta = contador && contador.dataset.goatcounterSite;
+  if (conta) {
+    fetch('https://' + conta + '.goatcounter.com/counter/TOTAL.json')
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .then((dados) => {
+        const n = parseInt(String(dados.count).replace(/\D/g, ''), 10);
+        if (!n) return;
+        contador.querySelector('.contador-num').textContent = n.toLocaleString(contador.dataset.idioma || 'pt-BR');
+        contador.hidden = false;
+      })
+      .catch(() => {});
+  }
+}
