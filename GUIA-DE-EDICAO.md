@@ -9,8 +9,8 @@ Este guia explica as alterações mais comuns. Você não precisa saber programa
 | Foto e frase da página inicial | `_data/pt/inicio.yml` |
 | Texto do currículo e foto de rosto | `_data/pt/curriculo.yml` |
 | Produções em destaque | `_data/pt/destaques.yml` |
-| Fotos ao lado do título das abas | campo `imagens:` em `destaques.yml`, `audiovisual.yml` e `links.yml`; campo `imagem:` em `contato.yml` |
-| Vídeos (mesas-redondas e videoaulas) | `_data/pt/audiovisual.yml` |
+| Fotos ao lado do título das abas | campo `imagens:` em `destaques.yml`, `falas.yml` e `links.yml`; campo `imagem:` em `contato.yml` |
+| Vídeos (mesas-redondas e videoaulas) | `_data/pt/falas.yml` |
 | Instituições e grupos | `_data/pt/links.yml` |
 | Texto e campos da página de contato | `_data/pt/contato.yml` |
 | Lattes, ORCID, Google Acadêmico, Academia.edu, LinkedIn | `_data/perfis.yml` |
@@ -47,7 +47,7 @@ Abra `_data/pt/destaques.yml`, copie um bloco inteiro (da linha `- tipo:` até a
 Apague o bloco inteiro dela, do `- tipo:` até o `link:`.
 
 ### Incluir um vídeo
-Em `_data/pt/audiovisual.yml`, copie um bloco da lista `midia:` (para mesas e entrevistas) ou uma linha `- titulo:` / `link:` dentro de uma série de videoaulas. Links do YouTube geram a miniatura automaticamente.
+Em `_data/pt/falas.yml`, copie um bloco da lista `midia:` (para mesas e entrevistas) ou uma linha `- titulo:` / `link:` dentro de uma série de videoaulas. Links do YouTube geram a miniatura automaticamente.
 
 ### Trocar ou incluir fotos
 1. No repositório, abra a pasta `assets/fotos`.

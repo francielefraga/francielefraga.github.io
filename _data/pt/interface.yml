@@ -11,9 +11,9 @@ menu:
   - titulo: Destaques
     pagina: destaques
     endereco: /destaques/
-  - titulo: Audiovisual
-    pagina: audiovisual
-    endereco: /audiovisual/
+  - titulo: Falas
+    pagina: falas
+    endereco: /falas/
   - titulo: Links
     pagina: links
     endereco: /links/

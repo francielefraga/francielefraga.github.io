@@ -1,71 +1,71 @@
-# PÁGINA AUDIOVISUAL
+# PÁGINA FALAS
 # Links do YouTube mostram a miniatura do vídeo automaticamente.
 # Para incluir um item, copie um bloco inteiro e troque os textos.
 
-titulo: Audiovisual
-introducao: Participações em mesas-redondas e programas transmitidos online, e videoaulas produzidas para o ensino de arquitetura.
+titulo: Talks
+introducao: Round tables and programmes broadcast online, and video lessons produced for architecture teaching. All videos are in Portuguese.
 
 # Imagens ao lado do título (até 2). Apague as linhas para não usar imagem.
 imagens: []
 
 # ---------- Comentários na mídia e mesas-redondas ----------
-midia_titulo: Mesas-redondas e participações na mídia
+midia_titulo: Round tables and media appearances
 midia:
   - titulo: "O morar no Pampa gaúcho, aspectos materiais e simbólicos do habitar fronteiriço"
     ano: 2020
-    formato: Mesa-redonda
+    formato: Round table
     participantes: OLIVEIRA, A. L. C.; NUNES, J. S.; PEREIRA, I. K. S.
     link: https://www.youtube.com/watch?v=xE9CUaByeoY&list=PLk693KW7SoeKBmVbgmKHdnM89_IDGyG8g&index=3&t=3s
 
   - titulo: "Histórias do habitar Pelotas"
     ano: 2020
-    formato: Mesa-redonda
+    formato: Round table
     participantes: SILVEIRA, A. M.; BUJES, K. V. O.; AMARAL, M. F.
     link: https://www.youtube.com/watch?v=ivyp88Kb8f0&list=PLk693KW7SoeK1dfLYZvPBLCvFkbujdaa2&index=3&t=7s
 
   - titulo: "Memórias e cozinha: reflexões sobre o espaço e a construção dos indivíduos"
     ano: 2020
-    formato: Mesa-redonda
+    formato: Round table
     participantes: TEIXEIRA, A. C.
     link: https://www.youtube.com/watch?v=LoN4WLLhm8Y&list=PLk693KW7SoeK1dfLYZvPBLCvFkbujdaa2&index=2&t=971s
 
   - titulo: "O morar após a morte: cemitérios"
     ano: 2020
-    formato: Mesa-redonda
+    formato: Round table
     participantes: ALFONSO, L. P.; SANTOS, F. G.; AIRES, A. P.; HATTORI, M. L.
     link: https://www.youtube.com/watch?v=9sN6CzqBQfk&list=PLk693KW7SoeLjZWthUdH6RhD0Y24VBsU-&index=6&t=13s
 
   - titulo: "Patrimônio fronteiriço Brasil-Uruguay"
     ano: 2021
-    formato: Mesa-redonda
+    formato: Round table
     participantes: LARROSA, C. A. A.; MACHADO, C. J. A.; MUNIZ, J. C.
     link: https://www.youtube.com/watch?v=keQpidVyrqs&list=PLk693KW7SoeIzWpElyH0LPQ_9eYc7yAVr&index=4&t=2650s
 
   - titulo: "Mulheres e patrimônio"
     ano: 2021
-    formato: Mesa-redonda
+    formato: Round table
     participantes: MENDES, A. B.; LOPES, M. F.; COSTA, I. O. S.; MACHADO, V.; BANDEIRA, C. C.
     link: https://www.youtube.com/watch?v=ZZelKROTdms&list=PLk693KW7SoeIOH5aAbbfeqJyLLBilas59&index=5&t=2524s
 
   - titulo: "Quartas com a FAUrb: Papo Acadêmico"
     ano: 2021
-    formato: Programa online
+    formato: Online programme
     participantes: SILVA, V. F. B.; DETONI, L. P.; NUNES, G. O.
     link: https://www.instagram.com/tv/CT28OduABPW/
 
   - titulo: "7ª SIIEPE UFPel, ENPOS: mesa de trabalhos indicados a destaque"
     ano: 2021
-    formato: Sessão de apresentação
+    formato: Paper session
     participantes: SILVEIRA, A. M.; ALFONSO, L. P.
     link: https://www.youtube.com/watch?v=pd7H7Z47Q0w&t=2030s
 
 # ---------- Videoaulas ----------
 # Cada série tem um link de playlist e a lista das aulas (abre ao clicar).
-videoaulas_titulo: Videoaulas
-videoaulas_texto: Material didático produzido em 2020 e 2021 para o Curso Técnico em Edificações do IFSul, Campus Avançado Jaguarão, organizado por disciplina.
+videoaulas_titulo: Video lessons
+videoaulas_texto: Teaching material produced in 2020 and 2021 for the Technical Course in Building at IFSul, Jaguarão campus, grouped by subject.
 videoaulas:
-  - serie: "Desenho Técnico Auxiliado pelo Computador 2"
-    descricao: Desenho técnico do projeto arquitetônico, do template ao detalhamento de esquadrias.
+  - serie: "Computer-Aided Technical Drawing 2"
+    descricao: Technical drawing of the architectural design, from template set-up to window and door details.
     playlist: https://www.youtube.com/playlist?list=PL4IoT7xvl6fVQ0rbwCyDyTJrjQn9MqT0q
     aulas:
       - titulo: Criando e configurando template
@@ -101,8 +101,8 @@ videoaulas:
       - titulo: Detalhamento de esquadrias (parte 2)
         link: https://www.youtube.com/watch?v=1vWoxX-IuPI
 
-  - serie: "Projeto Arquitetônico 2: levantamento cadastral"
-    descricao: Levantamento de edificação existente, da trena eletrônica à fachada.
+  - serie: "Architectural Design 2: measured building survey"
+    descricao: Survey of an existing building, from the laser measure to the façade.
     playlist: https://www.youtube.com/playlist?list=PL4IoT7xvl6fV-znzqlCOxcQOHMy4FeRAb
     aulas:
       - titulo: Usando a trena eletrônica
@@ -126,8 +126,8 @@ videoaulas:
       - titulo: Levantamento de fachada (parte 2)
         link: https://www.youtube.com/watch?v=AcfOYmTJ2XA
 
-  - serie: "Modelagem Gráfica Digital"
-    descricao: Interface do programa, comandos básicos e modelagem do projeto arquitetônico no SketchUp.
+  - serie: "Digital Graphic Modelling"
+    descricao: Software interface, basic commands and modelling the architectural design in SketchUp.
     playlist: https://www.youtube.com/playlist?list=PL4IoT7xvl6fV-tlZ2qc9tIANOmvZez9lE
     aulas:
       - titulo: Interface do programa e comandos básicos (parte 1)
@@ -141,8 +141,8 @@ videoaulas:
       - titulo: Modelando o projeto arquitetônico no SketchUp (parte 2)
         link: https://www.youtube.com/watch?v=VN6VIh6suaw
 
-  - serie: "Projeto Arquitetônico 1: dimensionamento dos ambientes"
-    descricao: Dimensionamento de ambientes residenciais.
+  - serie: "Architectural Design 1: sizing of rooms"
+    descricao: Sizing of residential rooms.
     playlist: https://www.youtube.com/playlist?list=PL4IoT7xvl6fXXsxHmu5sIptXtnWtvJGJG
     aulas:
       - titulo: Introdução
@@ -152,8 +152,8 @@ videoaulas:
       - titulo: Banheiros
         link: https://www.youtube.com/watch?v=pw0MzRCoyKQ
 
-  - serie: "Aulas avulsas"
-    descricao: Patrimônio edificado e técnicas de levantamento (2020).
+  - serie: "Single lessons"
+    descricao: Built heritage and survey techniques (2020).
     playlist: ""
     aulas:
       - titulo: "Gincana das Argamassas, Rodada V: argamassas em edificações históricas"

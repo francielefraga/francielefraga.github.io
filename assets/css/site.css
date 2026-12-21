@@ -154,7 +154,7 @@ a.cartao:hover{border-color:var(--fg-1);color:var(--fg-1);transform:translateY(-
 a.cartao:hover .cartao-acao .seta{transform:translateX(4px)}
 .seta{transition:transform var(--dur-2) var(--ease-out)}
 
-/* ---------- Audiovisual ---------- */
+/* ---------- Falas ---------- */
 .grade-videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:24px}
 .video{display:flex;flex-direction:column;gap:10px;color:var(--fg-1);text-decoration:none}
 .video h3{font-size:19px;line-height:1.25}

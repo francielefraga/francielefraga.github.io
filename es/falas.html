@@ -1,0 +1,56 @@
+---
+layout: base
+lang: es
+pagina: falas
+titulo: Charlas
+---
+{%- assign c = site.data[page.lang].falas -%}
+{%- assign t = site.data[page.lang].interface -%}
+{% include cabecalho.html forma="frisos" tom="pessego" titulo=c.titulo intro=c.introducao imagens=c.imagens %}
+
+<section class="bloco">
+  <h2 class="revela">{{ c.midia_titulo }}</h2>
+  <div class="grade-videos">
+    {%- for m in c.midia %}
+    {% include video-id.html link=m.link %}
+    <a class="video revela" href="{{ m.link }}" target="_blank" rel="noopener">
+      <div class="video-capa">
+        {%- if vid != "" %}<img src="https://img.youtube.com/vi/{{ vid }}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">{% endif %}
+        <span class="video-play" aria-hidden="true"><svg class="ui" viewBox="0 0 24 24"><polygon points="7 4 20 12 7 20 7 4"/></svg></span>
+      </div>
+      <div class="cartao-meta"><span class="rotulo">{{ m.formato }}</span><span class="rotulo">{{ m.ano }}</span></div>
+      <h3>{{ m.titulo }}</h3>
+      <p class="autores">{{ t.com }} {{ m.participantes }}</p>
+    </a>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="bloco">
+  <h2 class="revela">{{ c.videoaulas_titulo }}</h2>
+  <p class="revela intro-bloco">{{ c.videoaulas_texto }}</p>
+  <div class="series">
+    {%- for s in c.videoaulas %}
+    {% assign primeira = s.aulas | first %}{% include video-id.html link=primeira.link %}
+    <article class="serie revela">
+      <div class="video-capa">
+        {%- if vid != "" %}<img src="https://img.youtube.com/vi/{{ vid }}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">{% endif %}
+        <span class="serie-num">{{ s.aulas.size }} {{ t.aulas }}</span>
+      </div>
+      <div class="serie-texto">
+        <h3>{{ s.serie }}</h3>
+        <p>{{ s.descricao }}</p>
+        {%- if s.playlist != "" %}<a class="botao botao-secundario" href="{{ s.playlist }}" target="_blank" rel="noopener">{{ t.ver_playlist }} {% include seta.html %}</a>{% endif %}
+        <details>
+          <summary>{{ t.ver_aulas }}</summary>
+          <ol>
+            {%- for a in s.aulas %}
+            <li><a href="{{ a.link }}" target="_blank" rel="noopener">{{ a.titulo }}</a></li>
+            {%- endfor %}
+          </ol>
+        </details>
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
