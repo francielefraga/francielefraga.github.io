@@ -11,6 +11,7 @@ pagina: inicio
     <h1 class="revela">Franciele <span>Fraga</span></h1>
     <p class="abertura-sub revela">{{ c.subtitulo }}</p>
     <p class="rotulo revela">{{ t.assinatura }}</p>
+    {% include perfis-inicio.html titulo=t.perfis %}
     <div class="acoes revela">
       <a class="botao botao-acento" href="{{ c.botao_1_link | relative_url }}">{{ c.botao_1 }} {% include seta.html %}</a>
       <a class="botao botao-contorno-claro" href="{{ c.botao_2_link | relative_url }}">{{ c.botao_2 }}</a>

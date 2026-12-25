@@ -1,0 +1,6 @@
+{%- comment -%} Perfis acadêmicos na abertura da Início. Só aparecem no celular; no computador ficam no menu lateral. {%- endcomment -%}
+<nav class="perfis-inicio revela" aria-label="{{ include.titulo | default: 'Perfis acadêmicos' }}">
+  {%- for p in site.data.perfis %}
+  <a href="{{ p.link }}" target="_blank" rel="noopener" aria-label="{{ p.nome }}"><span class="perfis-inicio-icone">{% include perfil-icone.html icone=p.icone %}</span><span class="perfis-inicio-nome">{{ p.nome_curto | default: p.nome }}</span></a>
+  {%- endfor %}
+</nav>

@@ -1,23 +1,29 @@
 # Perfis acadêmicos e redes. Aparecem como ícones no menu lateral e no rodapé.
-# Para esconder um perfil, apague o bloco inteiro (as 3 linhas).
+# Para esconder um perfil, apague o bloco inteiro (as 4 linhas).
+# nome_curto: texto que aparece embaixo do ícone na página inicial, no celular.
 # icone: lattes | orcid | scholar | academia | linkedin | email
 
 - nome: Currículo Lattes
+  nome_curto: Lattes
   icone: lattes
   link: http://lattes.cnpq.br/6071776381676775
 
 - nome: ORCID
+  nome_curto: ORCID
   icone: orcid
   link: https://orcid.org/0000-0002-8615-3440
 
 - nome: Google Acadêmico
+  nome_curto: Scholar
   icone: scholar
   link: https://scholar.google.com.br/citations?user=BunhijAAAAAJ&hl=pt-BR
 
 - nome: Academia.edu
+  nome_curto: Academia
   icone: academia
   link: https://ufpel-br.academia.edu/FrancieleFragaPereira
 
 - nome: LinkedIn
+  nome_curto: LinkedIn
   icone: linkedin
   link: https://www.linkedin.com/in/franciele-fraga-667317143/
